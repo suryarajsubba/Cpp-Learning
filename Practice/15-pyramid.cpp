@@ -2,17 +2,24 @@
 
 int main()
 {
-    for (int i=0; i<5; i++)
+    int n;      // no. of rows
+
+    // user input
+    std::cout << "Enter the number of rows: ";
+    std::cin >> n;
+
+    // print the pyramid
+    for (int i=0; i<n; i++)     // rows
     {
-        for (int j=0; j<9; j++)
+        for (int j=0; j<(2*n-1); j++)   // columns
         {
-            if (i+j < 4)
+            if (i+j < n-1)
             {
                 std::cout << " ";
             }
             else 
             {
-                if (j-i <= 4)
+                if (j-i <= n-1)
                 {
                     std::cout << "*";
                 }
